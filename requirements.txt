@@ -1,0 +1,10 @@
+flask
+requests
+openai
+transformers
+scikit-learn
+nltk
+spacy
+textblob
+sentence-transformers
+
